@@ -4,13 +4,53 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Rakebul Hasan — Tech Lead &amp; Research Scientist</title>
-  <meta name="description" content="Rakebul Hasan — Tech Lead and Research Scientist working on enterprise AI, natural language processing, and machine learning." />
+  <meta name="description" content="Rakebul Hasan — Technical lead and applied researcher working in natural language processing, machine learning, and enterprise AI systems. Tech Lead &amp; Research Scientist at Siemens AG." />
   <meta property="og:title" content="Rakebul Hasan — Tech Lead &amp; Research Scientist" />
-  <meta property="og:description" content="AI engineer and researcher with a PhD in Computer Science from Inria, working across NLP, machine learning, and enterprise AI systems." />
+  <meta property="og:description" content="Technical lead and applied researcher working in natural language processing, machine learning, and enterprise AI systems. PhD from Inria." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://rhasan.github.io/" />
   <meta property="og:image" content="https://avatars.githubusercontent.com/u/1080478?v=4" />
+  <link rel="canonical" href="https://rhasan.github.io/" />
   <link rel="icon" href="https://avatars.githubusercontent.com/u/1080478?v=4" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Rakebul Hasan",
+    "url": "https://rhasan.github.io/",
+    "image": "https://avatars.githubusercontent.com/u/1080478?v=4",
+    "jobTitle": "Tech Lead, Research Scientist",
+    "description": "Technical lead and applied researcher working in natural language processing, machine learning, and enterprise AI systems.",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Siemens AG"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Munich",
+      "addressCountry": "DE"
+    },
+    "alumniOf": [
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Inria & Université Côte d'Azur"
+      },
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "University of Trento"
+      },
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "American International University-Bangladesh"
+      }
+    ],
+    "sameAs": [
+      "https://www.linkedin.com/in/rakeb",
+      "https://github.com/rhasan",
+      "https://scholar.google.com/citations?user=SzMb9NcAAAAJ"
+    ]
+  }
+  </script>
   <style>
     :root {
       --bg: #f8fafc;
@@ -47,17 +87,21 @@
       padding: 48px 20px 72px;
     }
 
-    /* Header / Profile */
+    /* Header + Intro Card */
     header {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 16px;
       padding: 28px;
       box-shadow: var(--shadow-sm);
+      margin-bottom: 20px;
+    }
+
+    .hero-top {
       display: flex;
       gap: 24px;
       align-items: center;
-      margin-bottom: 28px;
+      margin-bottom: 20px;
     }
 
     .avatar {
@@ -81,13 +125,7 @@
       font-size: 1.02rem;
       color: var(--text-secondary);
       font-weight: 500;
-      margin-bottom: 4px;
-    }
-
-    .location {
-      font-size: 0.9rem;
-      color: var(--muted);
-      margin-bottom: 14px;
+      margin-bottom: 12px;
     }
 
     .badges {
@@ -123,7 +161,14 @@
       flex-shrink: 0;
     }
 
-    /* Sections */
+    .intro {
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      color: var(--text-secondary);
+      font-size: 0.96rem;
+    }
+
+    /* Section Cards */
     section {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -142,12 +187,132 @@
       margin-bottom: 16px;
     }
 
-    .about p {
-      color: var(--text-secondary);
-      font-size: 0.98rem;
+    /* Experience & Education */
+    .item {
+      padding: 13px 0;
+      border-top: 1px solid var(--border);
     }
 
-    /* Project Card */
+    .item:first-of-type {
+      padding-top: 0;
+      border-top: none;
+    }
+
+    .item:last-of-type {
+      padding-bottom: 0;
+    }
+
+    .item-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 3px;
+    }
+
+    .item-title {
+      font-size: 0.99rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .item-org {
+      color: var(--text-secondary);
+      font-weight: 500;
+    }
+
+    .item-dates {
+      font-size: 0.85rem;
+      color: var(--muted);
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .item-desc {
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+    }
+
+    /* Publications & Patents */
+    .subhead {
+      font-size: 0.9rem;
+      font-weight: 650;
+      color: var(--text);
+      margin-top: 4px;
+      margin-bottom: 8px;
+    }
+
+    .subhead.spaced {
+      margin-top: 18px;
+    }
+
+    .pub-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .pub-list li {
+      font-size: 0.93rem;
+      color: var(--text-secondary);
+      padding-left: 14px;
+      position: relative;
+    }
+
+    .pub-list li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      color: var(--muted);
+    }
+
+    .pub-link {
+      color: var(--text);
+      font-weight: 600;
+      text-decoration: none;
+      border-bottom: 1px solid var(--border);
+      transition: color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .pub-link:hover {
+      color: var(--accent);
+      border-bottom-color: var(--accent);
+    }
+
+    .pub-arrow {
+      font-size: 0.82em;
+      color: var(--muted);
+      margin-left: 2px;
+    }
+
+    .pub-venue {
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    .scholar-link-wrap {
+      margin-top: 18px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+
+    .scholar-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .scholar-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Code Samples Card */
     .project-card {
       display: block;
       text-decoration: none;
@@ -207,111 +372,6 @@
       margin-bottom: 0;
     }
 
-    /* Experience & Education */
-    .item {
-      padding: 14px 0;
-      border-top: 1px solid var(--border);
-    }
-
-    .item:first-of-type {
-      padding-top: 0;
-      border-top: none;
-    }
-
-    .item:last-of-type {
-      padding-bottom: 0;
-    }
-
-    .item-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 12px;
-      flex-wrap: wrap;
-      margin-bottom: 4px;
-    }
-
-    .item-title {
-      font-size: 0.99rem;
-      font-weight: 600;
-      color: var(--text);
-    }
-
-    .item-org {
-      color: var(--text-secondary);
-      font-weight: 500;
-    }
-
-    .item-dates {
-      font-size: 0.85rem;
-      color: var(--muted);
-      white-space: nowrap;
-    }
-
-    .item-desc {
-      font-size: 0.93rem;
-      color: var(--text-secondary);
-    }
-
-    /* Publications & Patents */
-    .subhead {
-      font-size: 0.9rem;
-      font-weight: 650;
-      color: var(--text);
-      margin-top: 4px;
-      margin-bottom: 8px;
-    }
-
-    .subhead.spaced {
-      margin-top: 18px;
-    }
-
-    .pub-list {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 9px;
-    }
-
-    .pub-list li {
-      font-size: 0.93rem;
-      color: var(--text-secondary);
-      padding-left: 14px;
-      position: relative;
-    }
-
-    .pub-list li::before {
-      content: "•";
-      position: absolute;
-      left: 0;
-      color: var(--muted);
-    }
-
-    .pub-venue {
-      color: var(--muted);
-      font-size: 0.88rem;
-    }
-
-    .scholar-link-wrap {
-      margin-top: 18px;
-      padding-top: 14px;
-      border-top: 1px solid var(--border);
-    }
-
-    .scholar-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      font-size: 0.9rem;
-      font-weight: 600;
-      color: var(--accent);
-      text-decoration: none;
-    }
-
-    .scholar-link:hover {
-      text-decoration: underline;
-    }
-
     footer {
       text-align: center;
       font-size: 0.82rem;
@@ -325,9 +385,13 @@
       }
 
       header {
+        padding: 24px 20px;
+      }
+
+      .hero-top {
         flex-direction: column;
         text-align: center;
-        padding: 24px 20px;
+        gap: 16px;
       }
 
       .badges {
@@ -343,50 +407,47 @@
 <body>
   <div class="container">
     <header>
-      <img
-        class="avatar"
-        src="https://avatars.githubusercontent.com/u/1080478?v=4"
-        alt="Rakebul Hasan"
-        width="96"
-        height="96"
-      />
-      <div class="hero-info">
-        <h1>Rakebul Hasan</h1>
-        <p class="headline">Tech Lead &amp; Research Scientist · AI &amp; NLP</p>
-        <p class="location">Munich, Germany</p>
-        <div class="badges">
-          <a class="badge" href="https://www.linkedin.com/in/rakeb" target="_blank" rel="noopener noreferrer">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
-            </svg>
-            LinkedIn
-          </a>
-          <a class="badge" href="https://github.com/rhasan" target="_blank" rel="noopener noreferrer">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/>
-            </svg>
-            GitHub
-          </a>
-          <a class="badge" href="https://scholar.google.com/citations?user=SzMb9NcAAAAJ" target="_blank" rel="noopener noreferrer">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M12 3L1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9L12 3zm6.82 6L12 12.72 5.18 9 12 5.28 18.82 9zM17 15.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72z"/>
-            </svg>
-            Google Scholar
-          </a>
+      <div class="hero-top">
+        <img
+          class="avatar"
+          src="https://avatars.githubusercontent.com/u/1080478?v=4"
+          alt="Rakebul Hasan"
+          width="96"
+          height="96"
+        />
+        <div class="hero-info">
+          <h1>Rakebul Hasan</h1>
+          <p class="headline">Tech Lead &amp; Research Scientist · Siemens AG, Munich</p>
+          <div class="badges">
+            <a class="badge" href="https://www.linkedin.com/in/rakeb" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+              </svg>
+              LinkedIn
+            </a>
+            <a class="badge" href="https://github.com/rhasan" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/>
+              </svg>
+              GitHub
+            </a>
+            <a class="badge" href="https://scholar.google.com/citations?user=SzMb9NcAAAAJ" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 3L1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9L12 3zm6.82 6L12 12.72 5.18 9 12 5.28 18.82 9zM17 15.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72z"/>
+              </svg>
+              Google Scholar
+            </a>
+          </div>
         </div>
       </div>
+      <p class="intro">
+        Technical lead and applied researcher working in natural language processing, machine learning, and
+        enterprise AI systems, with over 15 years of experience across industry and research. PhD from Inria
+        (Université Côte d'Azur).
+      </p>
     </header>
 
     <main>
-      <section class="about">
-        <h2>About</h2>
-        <p>
-          Technical lead and applied researcher working in natural language processing, machine learning, and
-          enterprise AI systems, with over 15 years of experience across industry and research. PhD from Inria
-          (Université Côte d'Azur).
-        </p>
-      </section>
-
       <section>
         <h2>Experience</h2>
 
@@ -399,8 +460,7 @@
             <span class="item-dates">2018 – Present</span>
           </div>
           <p class="item-desc">
-            Building enterprise AI systems, training LLMs, and applying NLP across Siemens' business domains
-            including manufacturing, mobility, energy, and building technologies.
+            Enterprise AI systems, LLM training, and NLP across manufacturing, mobility, energy, and building technologies.
           </p>
         </div>
 
@@ -413,7 +473,7 @@
             <span class="item-dates">2016 – 2018</span>
           </div>
           <p class="item-desc">
-            Built an end-to-end NLP and data processing pipeline for automated hotel summaries and large-scale hotel search.
+            End-to-end NLP and data pipelines for hotel summaries and search.
           </p>
         </div>
 
@@ -426,7 +486,7 @@
             <span class="item-dates">2014 – 2016</span>
           </div>
           <p class="item-desc">
-            Developed distributed data processing and query execution components for IBM's Hadoop-based BigInsights / Big SQL platform.
+            Distributed data processing and query execution for BigInsights / Big SQL.
           </p>
         </div>
 
@@ -439,7 +499,7 @@
             <span class="item-dates">2011 – 2014</span>
           </div>
           <p class="item-desc">
-            Conducted applied research bridging Knowledge Graphs, database query optimization, Machine Learning, and Information Retrieval.
+            Applied research in knowledge graphs, query optimization, machine learning, and information retrieval.
           </p>
         </div>
 
@@ -452,7 +512,7 @@
             <span class="item-dates">2008 – 2011</span>
           </div>
           <p class="item-desc">
-            Worked on NLP, information retrieval, information extraction, and knowledge graph technologies across multiple research institutions.
+            Research in NLP, information retrieval, and knowledge graphs.
           </p>
         </div>
       </section>
@@ -497,11 +557,15 @@
         <div class="subhead">Publications</div>
         <ul class="pub-list">
           <li>
-            <strong>Fsponer: Few-shot prompt optimization for named entity recognition in domain-specific scenarios</strong>
+            <a class="pub-link" href="https://arxiv.org/abs/2407.08035" target="_blank" rel="noopener noreferrer">
+              Fsponer: Few-shot prompt optimization for named entity recognition in domain-specific scenarios<span class="pub-arrow" aria-hidden="true">↗</span>
+            </a>
             <span class="pub-venue"> — ECAI 2024</span>
           </li>
           <li>
-            <strong>Named Entity Recognition in Industrial Tables using Tabular Language Models</strong>
+            <a class="pub-link" href="https://aclanthology.org/2022.emnlp-industry.35/" target="_blank" rel="noopener noreferrer">
+              Named Entity Recognition in Industrial Tables using Tabular Language Models<span class="pub-arrow" aria-hidden="true">↗</span>
+            </a>
             <span class="pub-venue"> — EMNLP 2022</span>
           </li>
         </ul>
@@ -509,15 +573,21 @@
         <div class="subhead spaced">Patents</div>
         <ul class="pub-list">
           <li>
-            <strong>Classification of tickets in building automation using a large language model</strong>
+            <a class="pub-link" href="https://patents.google.com/patent/US20250383636A1/en" target="_blank" rel="noopener noreferrer">
+              Classification of tickets in building automation using a large language model<span class="pub-arrow" aria-hidden="true">↗</span>
+            </a>
             <span class="pub-venue"> — US Patent App. 18/742,739 (lead inventor)</span>
           </li>
           <li>
-            <strong>Automatically annotating columns of a table with semantic types</strong>
+            <a class="pub-link" href="https://patents.google.com/patent/EP3933699A1/en" target="_blank" rel="noopener noreferrer">
+              Automatically annotating columns of a table with semantic types<span class="pub-arrow" aria-hidden="true">↗</span>
+            </a>
             <span class="pub-venue"> — EP 3 933 699 A1 (sole inventor)</span>
           </li>
           <li>
-            <strong>Method and apparatus for performing entity linking</strong>
+            <a class="pub-link" href="https://patents.google.com/patent/US20210406706A1/en" target="_blank" rel="noopener noreferrer">
+              Method and apparatus for performing entity linking<span class="pub-arrow" aria-hidden="true">↗</span>
+            </a>
             <span class="pub-venue"> — US 20210406706 A1 (lead inventor)</span>
           </li>
         </ul>
